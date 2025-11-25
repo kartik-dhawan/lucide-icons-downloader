@@ -1,0 +1,8 @@
+downloaded_icons
+node_modules
+dist
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+package-lock.json
